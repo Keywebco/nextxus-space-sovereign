@@ -4,7 +4,7 @@ Sovereign backup of NextXus Space (nextxus.space) — "Expansion, Exploration, L
 
 ## Live
 
-https://keywebco.github.io/nextxus-space-sovereign/
+https://next-xus.net/nextxus-space-sovereign/
 
 ## What's here
 
@@ -13,4 +13,4 @@ https://keywebco.github.io/nextxus-space-sovereign/
 - `previous-edition.html` — the archived previous edition
 - `.gitlab-ci.yml` — CI configuration
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
